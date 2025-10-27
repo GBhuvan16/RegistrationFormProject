@@ -5,6 +5,9 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+import static org.springframework.data.jpa.domain.AbstractPersistable_.id;
+
+
 @Data
 @Entity
 @AllArgsConstructor
@@ -17,6 +20,11 @@ public class User {
     Long id;
     String userName;
     String password;
+
+    //public User(){}
+    public Long getId(){
+        return id;
+    }
 
     public String getUserName() {
         return userName;
@@ -33,6 +41,6 @@ public class User {
     public void setPassword(String password) {
         this.password = password;
     }
-
-
+//
+//
 }
